@@ -9,10 +9,11 @@ I don't know I thought it would be a fun project.
 
 Well first I recommend you setup your own [wisp proxy](https://github.com/MercuryWorkshop/wisp-protocol#server-implementations) (I recommend this [one](https://github.com/MercuryWorkshop/wisp-server-python)). We will run the server on [unkernel](https://github.com/pithings/unkernel) a linux kernel compiled to Webassembly. Go to [unkernel.dev](unkernel.dev) and go into Settings > Machine and increase the memory and cpus (you can also go to Settings > Network and point it to your wisp proxy if you have one) and reboot. now you have 2 options.
 
-### 1 Line install
+### Install Script
 
 ```
-curl -s https://raw.githubusercontent.com/bszymala89/minecraft-server-in-a-browser/minecraft_server.sh | bash
+curl -o minecraft_server.sh https://raw.githubusercontent.com/bszymala89/minecraft-server-in-a-browser/refs/heads/main/minecraft_server.sh
+bash minecraft_server.sh
 ```
 
 then go through the prompts and type `/tunnel start` in the console when the server is running and a url that you can join through should appear in the console.
